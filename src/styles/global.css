@@ -134,7 +134,7 @@ main {
   top: -110px;
   left: 75%;
 }
-/* slider */
+
 .slides-container {
   position: relative;
   display: flex;
@@ -178,7 +178,6 @@ main {
   top: 14px;
 }
 
-/* mobile nav */
 .nav-btn {
   position: relative;
   z-index: 2;
@@ -191,7 +190,7 @@ main {
     stroke: #333;
   }
 }
-/*  overlay effect */
+
 .menu-overlay {
   display: none;
   position: fixed;
